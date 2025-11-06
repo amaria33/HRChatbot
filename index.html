@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Knowledge Chatbot - Unified Government of Wyandotte County</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- External Libraries (CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.6.2/fuse.min.js"></script>
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="app-container">
+        
+        <!-- Left Sidebar: Filters & Upload -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>HR Knowledge Base</h1>
+                <div class="status-badge" id="statusBadge">
+                    <span class="status-docs">0 documents</span>
+                    <span class="status-sections">0 sections indexed</span>
+                </div>
+            </div>
+
+            <!-- Document Upload -->
+            <section class="upload-section">
+                <h2>Upload Documents</h2>
+                <div class="upload-area" id="uploadArea">
+                    <svg class="upload-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <p>Drag & drop files here</p>
+                    <p class="upload-hint">or click to browse</p>
+                    <p class="upload-formats">PDF, DOCX, TXT</p>
+                    <input type="file" id="fileInput" multiple accept=".pdf,.docx,.txt" hidden>
+                </div>
+                <div class="upload-progress" id="uploadProgress" style="display: none;">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">Processing...</p>
+                </div>
+            </section>
+
+            <!-- Filters -->
+            <section class="filters-section">
+                <h2>Filters</h2>
+                
+                <div class="filter-group">
+                    <label>Document Type</label>
+                    <div class="filter-chips" id="docTypeFilters">
+                        <button class="chip active" data-value="all">All</button>
+                        <button class="chip" data-value="HRG">HRG</button>
+                        <button class="chip" data-value="MOU">MOU</button>
+                        <button class="chip" data-value="LOU">LOU</button>
+                        <button class="chip" data-value="CBA">CBA</button>
+                        <button class="chip" data-value="Policy">Policy</button>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Department</label>
+                    <select id="departmentFilter" class="filter-select">
+                        <option value="all">All Departments</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Union</label>
+                    <select id="unionFilter" class="filter-select">
+                        <option value="all">All Unions</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Document Search</label>
+                    <input type="text" id="documentSearch" class="filter-input" placeholder="Search by title or article...">
+                </div>
+
+                <button class="btn-secondary" id="clearFilters">Clear Filters</button>
+            </section>
+
+            <!-- Admin Tools -->
+            <section class="admin-section">
+                <h2>Admin Tools</h2>
+                <button class="btn-secondary" id="editMetadataBtn">Edit Metadata</button>
+                <button class="btn-secondary" id="exportManifestBtn">Export Manifest</button>
+                <button class="btn-secondary" id="testSearchBtn">Test Search</button>
+            </section>
+
+            <!-- Helpful Links -->
+            <section class="links-section" id="helpfulLinksSection">
+                <h2>Helpful Links</h2>
+                <div id="helpfulLinksList"></div>
+            </section>
+        </aside>
+
+        <!-- Center: Chat Window -->
+        <main class="chat-container">
+            <div class="chat-header">
+                <h2>HR Knowledge Chatbot</h2>
+                <p class="chat-subtitle">Ask questions about HR policies, contracts, and guidelines</p>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">HR</div>
+                    <div class="message-content">
+                        <p>👋 Welcome! I'm your HR Knowledge Assistant.</p>
+                        <p>I can help you find information from uploaded HR documents including:</p>
+                        <ul>
+                            <li>HR Guides (HRGs)</li>
+                            <li>Memorandums of Understanding (MOUs/LOUs)</li>
+                            <li>Collective Bargaining Agreements (CBAs)</li>
+                            <li>HR Policies</li>
+                        </ul>
+                        <p><strong>To get started:</strong> Upload your HR documents using the sidebar, or ask me a question if documents are already loaded.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <div class="chat-input-wrapper">
+                    <input 
+                        type="text" 
+                        id="questionInput" 
+                        class="chat-input" 
+                        placeholder="Ask a question about HR policies, benefits, contracts..."
+                        autocomplete="off"
+                    >
+                    <button id="sendBtn" class="btn-send" disabled>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+                <div class="chat-suggestions" id="chatSuggestions"></div>
+            </div>
+        </main>
+
+        <!-- Right Drawer: Citation Viewer -->
+        <aside class="citation-drawer" id="citationDrawer">
+            <div class="drawer-header">
+                <h2>Source Details</h2>
+                <button class="drawer-close" id="drawerCloseBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="drawer-content" id="drawerContent">
+                <p class="drawer-empty">Click on a citation to view source details</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Modal: Metadata Editor -->
+    <div class="modal" id="metadataModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Edit Document Metadata</h2>
+                <button class="modal-close" id="metadataModalClose">×</button>
+            </div>
+            <div class="modal-body" id="metadataModalBody">
+                <p>Select a document to edit its metadata.</p>
+                <div id="metadataForm"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Test Search -->
+    <div class="modal" id="testSearchModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Test Search Quality</h2>
+                <button class="modal-close" id="testSearchModalClose">×</button>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="testSearchInput" class="filter-input" placeholder="Enter test query...">
+                <button class="btn-primary" id="runTestSearch">Search</button>
+                <div id="testSearchResults" class="test-results"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

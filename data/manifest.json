@@ -1,0 +1,309 @@
+{
+  "documents": [
+    {
+      "id": "doc_mou_afscme_2025",
+      "title": "MOU — AFSCME Local 1566 (2025-2027)",
+      "docType": "MOU",
+      "department": "Public Works, Parks, Facilities, Environmental Services",
+      "union": "AFSCME Local 1566",
+      "effectiveDate": "2025-01-01",
+      "expirationDate": "2027-12-31",
+      "content": "AFSCME Local 1566 MOU for Public Works, Parks, Facilities, Environmental Services employees (2025-2027). AFSCME employee wages and salary: 3.5% wage increase January 2025, 3.0% increase January 2026, 3.0% increase January 2027. AFSCME longevity pay: 5 years=$300, 10 years=$600, 15 years=$900, 20 years=$1200, 25 years=$1500, 30+ years=$2000 annually. AFSCME shift differential pay: 2nd shift (2PM-10PM) pays $1.50 per hour extra, 3rd shift (10PM-6AM) pays $2.00 per hour extra. AFSCME overtime pay: Time and a half (1.5x) after 40 hours per week or after 8 hours per day for Public Works employees. Double time (2.0x) for 7th consecutive day worked or holiday emergency work. AFSCME compensatory time maximum 240 hours accrual. AFSCME call-back pay minimum 3 hours at overtime rate. AFSCME standby/on-call pay $4.00 per hour. AFSCME vacation time: 0-2 years=80 hours, 3-4 years=96 hours, 5-9 years=120 hours, 10-14 years=144 hours, 15-19 years=168 hours, 20+ years=184 hours annually. Maximum carryover 320 hours. AFSCME sick leave: 8 hours per month (96 hours annual accrual), no maximum accrual limit, 30% payout upon retirement for employees with 20+ years service up to 1200 hours maximum. AFSCME holidays: 12 paid holidays including New Year's Day, MLK Day, Presidents Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Day After Thanksgiving, Christmas Eve, and Christmas Day. AFSCME personal leave: AFSCME employees receive 3 personal days (24 hours) per year. Personal leave is use-it-or-lose-it within calendar year but may be taken in 1-hour increments. AFSCME health insurance costs: Medical insurance 12% employee pays, Dental insurance 18% employee, Vision insurance 20% employee. AFSCME retirement KPERS: 6% employee contribution, 13.57% employer contribution, 5 year vesting period. For full details, upload sample_documents/afscme-mou-2025.txt",
+      "articles": [
+        { "number": "2", "title": "Wages and Compensation", "pages": "1-3" },
+        { "number": "3", "title": "Overtime and Premium Pay", "pages": "3-5" },
+        { "number": "4", "title": "Hours and Scheduling", "pages": "5-6" },
+        { "number": "5", "title": "Leave Benefits", "pages": "6-9" },
+        {
+          "number": "6",
+          "title": "Health and Welfare Benefits",
+          "pages": "9-11"
+        },
+        { "number": "11", "title": "Grievance Procedure", "pages": "14-15" }
+      ],
+      "file": "afscme-mou-2025.txt",
+      "link": ""
+    },
+    {
+      "id": "doc_mou_iaff_2024",
+      "title": "MOU — IAFF Local 64 (2024-2027)",
+      "docType": "MOU",
+      "department": "Fire Department",
+      "union": "IAFF Local 64",
+      "effectiveDate": "2024-07-01",
+      "expirationDate": "2027-06-30",
+      "content": "IAFF Local 64 MOU for Firefighters (2024-2027). Firefighter wages and compensation: 4.0% increase July 2024, 3.5% increase July 2025, 3.5% increase July 2026. Firefighter entry salary $52,000, Step 5 $66,315. Lieutenant base $78,400. Captain base $88,200. Firefighter longevity pay: 10yrs=$1000, 15yrs=$1500, 20yrs=$2000, 25yrs=$2500, 30+yrs=$3000. Paramedic premium $3600/year for firefighter paramedics. Firefighter work schedule: Firefighters work 24-hour shifts with 48 hours off between shifts. This is a rotating 3-platoon schedule with an average of 56 hours per week over a 28-day work period. Shift hours are 8:00 AM to 8:00 AM the next day. Firefighter overtime: FLSA Section 7(k) exemption applies. Firefighters receive overtime at 1.5x rate after working 212 hours in a 28-day period. Call-back pay is minimum 3 hours at overtime rate when firefighters are called back during off-duty time. Firefighter vacation: 0-4 years service = 120 hours (5 shifts), 5-9 years = 144 hours (6 shifts), 10-14 years = 168 hours (7 shifts), 15-19 years = 192 hours (8 shifts), 20+ years = 216 hours (9 shifts). Maximum carryover 480 hours. Firefighter sick leave: 24 hours per month (288 hours annually), no maximum accrual, 30% payout on retirement up to 1440 hours for firefighters with 20+ years. Firefighter personal leave: IAFF members receive 48 hours (2 shifts) personal leave per year. May be taken in 8-hour or 24-hour increments. Does not carry over. Firefighter holiday pay: 88 hours credited annually to leave bank for 11 observed holidays (New Year's Day, MLK Day, Presidents' Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Day After Thanksgiving, Christmas). Firefighter bereavement leave: Up to 72 hours (3 shifts) paid leave for death of immediate family member. Firefighter health insurance: Medical 10% employee cost, Dental 15% employee, Vision 15% employee. Firefighter retirement KPERS KP&F plan: 7% employee contribution, 25.57% employer contribution, retirement at age 55 with 20 years service (Rule of 75). For full details, upload sample_documents/iaff-mou-2025.txt",
+      "articles": [
+        { "number": "2", "title": "Wages and Compensation", "pages": "1-3" },
+        {
+          "number": "3",
+          "title": "Hours and Scheduling (24-hour shifts)",
+          "pages": "3-4"
+        },
+        { "number": "4", "title": "Overtime and Callback", "pages": "4-6" },
+        { "number": "5", "title": "Leave Benefits", "pages": "6-9" },
+        {
+          "number": "6",
+          "title": "Health and Welfare Benefits",
+          "pages": "9-11"
+        },
+        {
+          "number": "9",
+          "title": "Discipline and Investigation",
+          "pages": "15-16"
+        }
+      ],
+      "file": "iaff-mou-2025.txt",
+      "link": ""
+    },
+    {
+      "id": "hrg_section_2_employment",
+      "title": "HR Guide Section 2 — Employment General",
+      "docType": "HRG",
+      "department": "All Departments",
+      "union": "All/Non-Union",
+      "effectiveDate": "2025-01-01",
+      "expirationDate": null,
+      "content": "HR Guide Section 2 covers general employment policies. EQUAL OPPORTUNITY (2.01): The Unified Government is an equal opportunity employer. Employment decisions are based on merit, qualifications, and business needs without regard to race, color, religion, sex, national origin, age, disability, genetic information, sexual orientation, gender identity, or veteran status. HARASSMENT (2.02): The UG prohibits all forms of harassment including sexual harassment, discrimination, bullying, and hostile work environment. Employees should report harassment to supervisor, HR, or through the grievance procedure. Investigations are conducted promptly and confidentially. Retaliation is prohibited. SELECTION/TRANSFER (2.06): Job openings are posted internally and externally. Selection based on qualifications, experience, performance, and organizational needs. Current employees may apply for transfer or promotion. Veterans' preference applies per Kansas law. PROBATIONARY PERIOD (2.09): New hires serve a probationary period, typically 6 months for most positions, 12 months for public safety. Performance evaluated during probation. Employment may be terminated during probation without recourse to grievance procedure. ATTENDANCE (2.10): Employees expected to report to work on time and maintain regular attendance. Excessive absenteeism or tardiness subject to disciplinary action. Employees must notify supervisor of absences according to department procedures. AMERICANS WITH DISABILITIES ACT (2.17): UG complies with ADA. Reasonable accommodations provided to qualified individuals with disabilities. Employees should contact HR to request accommodations. Interactive process used to determine appropriate accommodations. REMOTE WORK POLICY (2.20): Remote work may be approved for eligible positions based on business needs. Requires written agreement specifying schedule, expectations, equipment, and performance standards. Remote work is a privilege, not a right, and may be revoked. Contact HR for specific policies and procedures.",
+      "articles": [
+        {
+          "number": "2.01",
+          "title": "Equal Opportunity in Employment",
+          "pages": ""
+        },
+        {
+          "number": "2.02",
+          "title": "Harassment in the Workplace",
+          "pages": ""
+        },
+        {
+          "number": "2.06",
+          "title": "Selection/Transfer of Employees",
+          "pages": ""
+        },
+        { "number": "2.09", "title": "Probationary Period", "pages": "" },
+        { "number": "2.10", "title": "Attendance", "pages": "" },
+        {
+          "number": "2.17",
+          "title": "Americans with Disabilities Act",
+          "pages": ""
+        },
+        { "number": "2.20", "title": "Remote Work Policy", "pages": "" }
+      ],
+      "file": "",
+      "link": "https://www.wycokck.org/Departments/Human-Resources/HR-Guide"
+    },
+    {
+      "id": "hrg_section_3_pay",
+      "title": "HR Guide Section 3 — Pay Practices",
+      "docType": "HRG",
+      "department": "All Departments",
+      "union": "All/Non-Union",
+      "effectiveDate": "2025-01-01",
+      "expirationDate": null,
+      "content": "HR Guide Section 3 covers pay practices and compensation. CLASSIFICATION & COMPENSATION (3.1): Positions classified based on duties, responsibilities, and qualifications. Pay grades and ranges established for each classification. Wage increases based on performance, longevity, and budget appropriations. Step increases granted annually for satisfactory performance within most classifications. Refer to specific MOUs for bargaining unit wage scales. PERFORMANCE REVIEW (3.2): Annual performance evaluations conducted for all employees. Evaluations assess job performance, goal achievement, and professional development. Ratings may affect merit increases, promotions, and continued employment. Employees have right to respond to evaluations in writing. SEPARATION FROM EMPLOYMENT (3.3): Employment may end through resignation, retirement, layoff, or termination. Resignations should provide 2 weeks notice. Exit interviews may be conducted. Final paycheck includes wages earned plus payout of accrued vacation (if applicable). Unused sick leave may be paid out per bargaining unit agreements for employees with 20+ years service. OVERTIME/COMPENSATORY TIME (3.4): Non-exempt employees eligible for overtime pay at 1.5x regular rate for hours over 40 per week (or per specific MOU provisions). Exempt employees not eligible for overtime. Compensatory time may be granted in lieu of overtime pay with employee agreement, subject to maximum accrual limits. Firefighters and law enforcement follow FLSA 7(k) exemption with different overtime thresholds. All overtime must be pre-approved by supervisor. RETIREMENT (3.5): Employees participate in Kansas Public Employees Retirement System (KPERS). Three tiers based on hire date. Regular employees contribute 6%, firefighters/police contribute 7% (KP&F plan). Vesting period 5 years for regular KPERS. Normal retirement age 65 or Rule of 85 (age + years of service). KP&F allows retirement at age 55 with 20 years (Rule of 75). Contact KPERS for benefit estimates and retirement planning. See specific MOUs for employer contribution rates.",
+      "articles": [
+        {
+          "number": "3.1",
+          "title": "Classification & Compensation",
+          "pages": ""
+        },
+        { "number": "3.2", "title": "Performance Review", "pages": "" },
+        { "number": "3.3", "title": "Separation from Employment", "pages": "" },
+        { "number": "3.4", "title": "Overtime/Compensatory Time", "pages": "" },
+        { "number": "3.5", "title": "Retirement", "pages": "" }
+      ],
+      "file": "",
+      "link": "https://www.wycokck.org/Departments/Human-Resources/HR-Guide"
+    },
+    {
+      "id": "hrg_section_4_benefits",
+      "title": "HR Guide Section 4 — Benefits",
+      "docType": "HRG",
+      "department": "All Departments",
+      "union": "All/Non-Union",
+      "effectiveDate": "2025-01-01",
+      "expirationDate": null,
+      "content": "HR Guide Section 4 covers employee benefits. HEALTH CARE BENEFITS (4.1): The UG provides medical, dental, and vision insurance to eligible employees and their dependents. Employee contribution rates vary by bargaining unit (typically 10-18% for medical, 15-20% for dental/vision). Coverage begins first of month following 30 days of employment. Multiple plan options available during open enrollment. Premiums deducted pre-tax. See HR or specific MOU for detailed cost-sharing. EMPLOYEE ASSISTANCE PROGRAM (4.2): EAP provides confidential counseling and support services to employees and their families at no cost. Services include mental health counseling, substance abuse support, financial counseling, legal consultation, and work-life resources. Voluntary participation. Contact HR for EAP provider information. FLEXIBLE SPENDING ACCOUNTS (4.3): Section 125 plan allows pre-tax payroll deductions for eligible healthcare and dependent care expenses. Healthcare FSA for out-of-pocket medical expenses. Dependent Care FSA for childcare or eldercare. Annual election required during open enrollment. Use-it-or-lose-it applies, plan carefully. Maximum contribution limits set by IRS. EDUCATION REIMBURSEMENT PROGRAM (4.5): Employees may be eligible for tuition reimbursement for job-related courses at accredited institutions. Requires pre-approval from supervisor and HR. Reimbursement based on grade achieved and budget availability. Maximum reimbursement typically $2000-3000 per fiscal year. Employee must remain employed for specified period after reimbursement or repay. Contact HR for application process and eligibility requirements. Additional benefits may include life insurance, disability insurance, deferred compensation plans (457), wellness programs, and employee discounts. See specific bargaining unit MOUs for additional benefits.",
+      "articles": [
+        { "number": "4.1", "title": "Health Care Benefits", "pages": "" },
+        {
+          "number": "4.2",
+          "title": "Employee Assistance Program",
+          "pages": ""
+        },
+        {
+          "number": "4.3",
+          "title": "Flexible Spending Accounts Plan Section 125",
+          "pages": ""
+        },
+        {
+          "number": "4.5",
+          "title": "Education Reimbursement Program",
+          "pages": ""
+        }
+      ],
+      "file": "",
+      "link": "https://www.wycokck.org/Departments/Human-Resources/HR-Guide"
+    },
+    {
+      "id": "hrg_section_5_absences",
+      "title": "HR Guide Section 5 — Absences from Work",
+      "docType": "HRG",
+      "department": "All Departments",
+      "union": "All/Non-Union",
+      "effectiveDate": "2025-01-01",
+      "expirationDate": null,
+      "content": "HR Guide Section 5 covers absences from work including sick leave, vacation, holidays, and other leave types. SICK LEAVE (5.1): All regular full-time employees accrue sick leave. Accrual rates vary by bargaining unit: most accrue 8 hours per month (96 hours annually). Sick leave may be used for personal illness, injury, medical appointments, or to care for immediate family members. Employees may be required to provide medical documentation for absences of 3 or more consecutive days. Unused sick leave carries over year to year with no maximum accrual for most employees. Upon retirement with 20+ years of service, employees may receive partial payout of unused sick leave (typically 30% up to a maximum). VACATION (5.2): Full-time employees accrue vacation based on years of service. Typical accrual: 0-2 years = 80 hours, 3-4 years = 96 hours, 5-9 years = 120 hours, 10-14 years = 144 hours, 15-19 years = 168 hours, 20+ years = 184-216 hours annually depending on department. Vacation must be scheduled in advance and approved by supervisor. Maximum carryover limits apply (typically 240-480 hours depending on bargaining unit). HOLIDAYS (5.3): The Unified Government observes 11-12 paid holidays annually including New Year's Day, MLK Day, Presidents' Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Day After Thanksgiving, Christmas Eve (half day), and Christmas Day. Employees required to work on holidays receive holiday premium pay or compensatory time. PERSONAL LEAVE (5.4): Most employees receive 3 personal days (24 hours) per year. Personal leave is use-it-or-lose-it and does not carry over to the next year. May be taken in hourly increments with supervisor approval. BEREAVEMENT LEAVE (5.5): Employees receive up to 3-5 days paid bereavement leave for death of immediate family member (spouse, child, parent, sibling, grandparent, grandchild). Additional leave may be granted as vacation or personal leave. FAMILY & MEDICAL LEAVE FMLA POLICY (5.6): FMLA (Family and Medical Leave Act) policy provides eligible employees with up to 12 weeks of unpaid, job-protected leave per year. FMLA leave may be taken for: birth or adoption of child, serious health condition of employee, serious health condition of employee's spouse/child/parent, or qualifying military family leave. FMLA eligibility requirements: employed for at least 12 months, worked at least 1,250 hours in past 12 months. FMLA leave is unpaid but employees must use accrued paid leave (sick, vacation, personal) concurrently with FMLA. Health insurance coverage continues during FMLA leave. Employee returns to same or equivalent position after FMLA leave. Intermittent FMLA leave allowed for medical treatment. Contact HR to apply for FMLA leave and provide required medical certification. MILITARY LEAVE (5.7): Employees called to active military duty receive up to 30 days paid military leave per year. Additional unpaid leave granted as required by law (USERRA). PAID CHILDBIRTH PARENTAL LEAVE (5.13): Eligible employees receive up to 6 weeks paid parental leave for birth or adoption of a child. Must be used within 12 months of birth/adoption. See specific MOUs and contracts for variations by bargaining unit. Contact HR for detailed policy information.",
+      "articles": [
+        { "number": "5.1", "title": "Sick Leave", "pages": "" },
+        { "number": "5.2", "title": "Vacation", "pages": "" },
+        { "number": "5.3", "title": "Holidays", "pages": "" },
+        { "number": "5.4", "title": "Personal Leave", "pages": "" },
+        { "number": "5.5", "title": "Bereavement Leave", "pages": "" },
+        { "number": "5.6", "title": "Family & Medical Leave", "pages": "" },
+        { "number": "5.7", "title": "Military Leave", "pages": "" },
+        {
+          "number": "5.13",
+          "title": "Paid Childbirth Parental Leave",
+          "pages": ""
+        }
+      ],
+      "file": "",
+      "link": "https://www.wycokck.org/Departments/Human-Resources/HR-Guide"
+    },
+    {
+      "id": "hrg_section_6_safety",
+      "title": "HR Guide Section 6 — Safety in the Workplace",
+      "docType": "HRG",
+      "department": "All Departments",
+      "union": "All/Non-Union",
+      "effectiveDate": "2025-01-01",
+      "expirationDate": null,
+      "content": "HR Guide Section 6 covers workplace safety policies. WORKERS' COMPENSATION & INJURY LEAVE (6.1): All employees covered by Kansas Workers' Compensation. Employees injured on the job must report injury immediately to supervisor and complete incident report within 24 hours. Seek medical treatment from authorized providers. Workers' comp provides medical treatment and wage replacement (typically 67% of average weekly wage) for work-related injuries. First 7 days may be unpaid waiting period. Employees may supplement with accrued leave. Return to work program for modified duty when medically cleared. Contact Risk Management for claims assistance. DRIVER SAFETY & ACCIDENT REPORTING (6.2): Employees operating UG vehicles must have valid driver's license and acceptable driving record. Defensive driving training may be required. All vehicle accidents must be reported immediately to supervisor and police (if required). Complete accident report and notify Risk Management within 24 hours. Personal use of UG vehicles prohibited unless authorized. VIOLENCE FREE WORKPLACE (6.3): The UG maintains zero-tolerance policy for workplace violence, threats, intimidation, or aggressive behavior. Employees should report concerns to supervisor, HR, or security immediately. Threatening behavior may result in immediate termination and criminal prosecution. Restraining orders and protective orders should be reported to HR and security for enforcement on UG property. TAKE HOME VEHICLE POLICY (6.6): Take-home vehicles may be assigned to eligible positions based on business necessity and job requirements. Requires department head approval. Personal use limited to commuting unless authorized. Driver responsible for security and maintenance. Unauthorized use or passengers prohibited. Vehicles subject to GPS monitoring. See department policy for specific requirements.",
+      "articles": [
+        {
+          "number": "6.1",
+          "title": "Workers' Compensation & Injury Leave",
+          "pages": ""
+        },
+        {
+          "number": "6.2",
+          "title": "Driver Safety & Accident Reporting",
+          "pages": ""
+        },
+        { "number": "6.3", "title": "Violence Free Workplace", "pages": "" },
+        { "number": "6.6", "title": "Take Home Vehicle Policy", "pages": "" }
+      ],
+      "file": "",
+      "link": "https://www.wycokck.org/Departments/Human-Resources/HR-Guide"
+    },
+    {
+      "id": "hrg_section_7_conduct",
+      "title": "HR Guide Section 7 — Employee Conduct",
+      "docType": "HRG",
+      "department": "All Departments",
+      "union": "All/Non-Union",
+      "effectiveDate": "2025-01-01",
+      "expirationDate": null,
+      "content": "HR Guide Section 7 covers employee conduct and disciplinary procedures. RULES & DISCIPLINE (7.1): Employees expected to maintain professional conduct and comply with UG policies, procedures, and work rules. Progressive discipline typically includes verbal warning, written warning, suspension, and termination. Serious violations may result in immediate termination. Employees have right to representation during investigatory interviews (Weingarten rights for union members). Discipline documented in personnel file. See specific MOU for grievance rights. GRIEVANCE PROCEDURE (7.2): Formal process for resolving workplace disputes and alleged policy violations. Union employees follow grievance procedures in their respective MOUs (typically 3-5 steps: supervisor, department head, administrator, hearing officer/arbitration). Non-union employees may appeal through HR and Administrator. Time limits apply at each step. Employees have right to representation. Grievances must be filed in writing within specified timeframe (typically 10-15 days of incident). RESPONSIBLE USE OF INFORMATION TECHNOLOGY (7.3): UG computer systems, email, internet, and technology resources are for business use. Limited personal use permitted if it does not interfere with work. No expectation of privacy - all electronic communications subject to monitoring and review. Prohibited uses include: accessing inappropriate content, illegal activity, harassment, excessive personal use, unauthorized software, security violations. Violations may result in discipline up to termination and criminal prosecution. SUBSTANCE ABUSE (7.4): UG maintains drug-free workplace. Use, possession, distribution, or being under influence of illegal drugs or alcohol during work hours or on UG property strictly prohibited. Safety-sensitive positions subject to drug testing (pre-employment, random, reasonable suspicion, post-accident). Employees with substance abuse problems encouraged to seek help through EAP before violations occur. Violations subject to discipline up to termination. SOCIAL MEDIA POLICY (7.5): Employees should exercise caution and good judgment when posting on social media. Do not disclose confidential information, make disparaging comments about UG or coworkers, or engage in harassment or discrimination online. Distinguish personal views from UG positions. Personal social media activity that affects work performance or UG reputation may result in discipline. Report social media threats or concerns to supervisor or HR.",
+      "articles": [
+        { "number": "7.1", "title": "Rules & Discipline", "pages": "" },
+        { "number": "7.2", "title": "Grievance Procedure", "pages": "" },
+        {
+          "number": "7.3",
+          "title": "Responsible Use of Information Technology",
+          "pages": ""
+        },
+        { "number": "7.4", "title": "Substance Abuse", "pages": "" },
+        { "number": "7.5", "title": "Social Media Policy", "pages": "" }
+      ],
+      "file": "",
+      "link": "https://www.wycokck.org/Departments/Human-Resources/HR-Guide"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is overtime calculated for AFSCME employees?",
+      "a": "Per AFSCME MOU Article 3.1, overtime is paid at 1.5x regular rate for hours worked over 40 in a workweek or over 8 in a workday (Public Works only). Double time (2.0x) applies for 7th consecutive day worked or holiday emergency call-outs. See also HR Guide Section 3.4.",
+      "refs": [{ "docId": "doc_mou_afscme_2025", "article": "3" }]
+    },
+    {
+      "q": "How is overtime calculated for firefighters (IAFF)?",
+      "a": "Per IAFF MOU Article 4.1, firefighters work under FLSA 7(k) exemption. Overtime is paid at 1.5x rate for hours worked over 212 hours in a 28-day work period. Minimum 3-hour callback pay applies when called back during off-duty time.",
+      "refs": [{ "docId": "doc_mou_iaff_2024", "article": "4" }]
+    },
+    {
+      "q": "Which holidays are observed organization-wide?",
+      "a": "Per HR Guide Section 5.3, the UG observes 11 holidays: New Year's Day, MLK Day, Presidents' Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Day After Thanksgiving, and Christmas. AFSCME members receive 12 holidays (adding Christmas Eve per MOU Article 5.3).",
+      "refs": [{ "docId": "hrg_section_5_absences" }]
+    },
+    {
+      "q": "How much vacation do employees earn?",
+      "a": "Per HR Guide Section 5.2, vacation accrual varies by years of service. AFSCME members have enhanced rates per MOU Article 5.1 (ranging from 80-184 hours annually). IAFF members earn 120-216 hours per MOU Article 5.1, calculated in 24-hour shift increments.",
+      "refs": [
+        { "docId": "hrg_section_5_absences" },
+        { "docId": "doc_mou_afscme_2025", "article": "5" }
+      ]
+    },
+    {
+      "q": "What is the sick leave payout upon retirement?",
+      "a": "Per HR Guide Section 5.1, employees with 20+ years service receive sick leave payout upon retirement. AFSCME and IAFF MOUs enhance this to 30% payout (vs standard 25%) up to 1,200 hours maximum for AFSCME and 1,440 hours for IAFF.",
+      "refs": [
+        { "docId": "hrg_section_5_absences" },
+        { "docId": "doc_mou_afscme_2025", "article": "5" }
+      ]
+    },
+    {
+      "q": "What are the remote work eligibility requirements?",
+      "a": "Per HR Guide Section 2.20 (Remote Work Policy), positions must not require regular in-person public interaction or on-site equipment. Employees must have completed probation, have satisfactory performance, and reliable high-speed internet. Department head approval required. See also AFSCME MOU Article 1.3 for bargaining unit modifications.",
+      "refs": [{ "docId": "hrg_section_2_employment" }]
+    },
+    {
+      "q": "How does KPERS retirement work?",
+      "a": "Per HR Guide Section 3.5, all eligible employees participate in Kansas Public Employees Retirement System (KPERS). Most employees contribute 6% with 5-year vesting. IAFF members participate in enhanced KP&F plan with 7% employee contribution, 25.57% employer contribution, and retirement at age 55 with 20 years (Rule of 75).",
+      "refs": [
+        { "docId": "hrg_section_3_pay" },
+        { "docId": "doc_mou_iaff_2024", "article": "6" }
+      ]
+    },
+    {
+      "q": "What health insurance options are available?",
+      "a": "Per HR Guide Section 4.1, the UG offers medical, dental, and vision coverage. Premium sharing varies: AFSCME members pay 12% medical/18% dental/20% vision per MOU Article 6.1. IAFF members pay 10% medical/15% dental/15% vision per MOU Article 6.1 (enhanced rates).",
+      "refs": [{ "docId": "hrg_section_4_benefits" }]
+    },
+    {
+      "q": "What is the probationary period for new employees?",
+      "a": "Per HR Guide Section 2.09, the standard probationary period is 6 months for most positions. During probation, employees may be terminated without cause. Probationary employees are not eligible for certain benefits and have limited grievance rights.",
+      "refs": [{ "docId": "hrg_section_2_employment" }]
+    },
+    {
+      "q": "What is paid parental leave?",
+      "a": "Per HR Guide Section 5.13, employees receive 6 weeks (240 hours for most, 144 hours/6 shifts for IAFF) paid parental leave for birth or adoption of a child. Must be used within 12 months of birth/placement. This is in addition to FMLA leave.",
+      "refs": [{ "docId": "hrg_section_5_absences" }]
+    }
+  ],
+  "helpfulLinks": [
+    {
+      "label": "UG HR Guide (Full Documentation)",
+      "url": "https://www.wycokck.org/Departments/Human-Resources/HR-Guide"
+    },
+    {
+      "label": "UG Human Resources Homepage",
+      "url": "https://www.wycokck.org/Departments/Human-Resources"
+    },
+    {
+      "label": "UG Benefits Information",
+      "url": "https://www.wycokck.org/Departments/Human-Resources/Benefits"
+    },
+    {
+      "label": "UG Careers Portal",
+      "url": "https://www.wycokck.org/Departments/Human-Resources/Careers"
+    },
+    {
+      "label": "Employee Self Service",
+      "url": "https://www.wycokck.org/Departments/Human-Resources/Employee-Self-Service"
+    },
+    { "label": "KPERS Website", "url": "https://www.kpers.org/" }
+  ]
+}
